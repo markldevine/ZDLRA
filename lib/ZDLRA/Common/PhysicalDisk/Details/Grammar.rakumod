@@ -70,7 +70,7 @@ token physicalSize              { <[\w.]>+                                      
 token slotNumber-line           { ^^ \s+ 'slotNumber:' \s+ '"'? <slotNumber> '"'?        \n }
 token slotNumber                { <[\d.:;\w\h]>+                                            }
 token status-line               { ^^ \s+ 'status:' \s+ <status>                          \n }
-token status                    { \w+                                                       }
+token status                    { <[\w\h-]>+                                                }
 
 =finish
 

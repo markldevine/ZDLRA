@@ -172,8 +172,8 @@ put 'dumping...';
 dd %ZDLRAS;
     }
 
-#report-on-physical-disks();
-report-on-alert-history();
+report-on-physical-disks();
+#report-on-alert-history();
 
 }
 =finish

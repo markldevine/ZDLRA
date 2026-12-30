@@ -5,6 +5,8 @@ use     ZDLRA::Common::PhysicalDisk::Details::Grammar;
 use     ZDLRA::Common::PhysicalDisk::Details::Record;
 use     Async::Command::Multi;
 
+use Data::Dump::Tree;
+
 has     @.cellcli-gateways  is required;
 has     %.Details           is built;
 
@@ -31,6 +33,7 @@ submethod TWEAK {
             my $actions             = ZDLRA::Common::PhysicalDisk::Details::Actions.new;
             die $storage-cell ~ ' parse failed!'
                 unless %!Details{$storage-cell} = ZDLRA::Common::PhysicalDisk::Details::Grammar.parse(%storagecell-details{$storage-cell}, :$actions).made;
+            }
         }
     }
 }
