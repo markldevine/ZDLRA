@@ -33,7 +33,6 @@ submethod TWEAK {
             my $actions             = ZDLRA::Common::PhysicalDisk::Details::Actions.new;
             die $storage-cell ~ ' parse failed!'
                 unless %!Details{$storage-cell} = ZDLRA::Common::PhysicalDisk::Details::Grammar.parse(%storagecell-details{$storage-cell}, :$actions).made;
-            }
         }
     }
 }
